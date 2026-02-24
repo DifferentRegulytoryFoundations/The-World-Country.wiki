@@ -1,3 +1,6 @@
+
+<img width="2560" height="2560" alt="ултра улучшенное с антарктидой" src="https://github.com/user-attachments/assets/376d4c1a-3823-4162-ae68-21a877a9908c" />
+
 Menshenin Vladimir Dmitrievich
 Российская Федерация
 Паспорт:

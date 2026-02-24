@@ -49,7 +49,7 @@ The country's landscape and infrastructure style represents infrastructure carve
 
 Self-sufficient, developing management system:
 
-**The Supreme Council** is the highest governing body of the country, headed by the chosen Family Light from the founder’s family as the head for life, the founder is the head for life in the position of “Highest”. The head of the Supreme Council has the greatest powers within the DRF.
+**1.The Supreme Council** is the highest governing body of the country, headed by the chosen Family Light from the founder’s family as the head for life, the founder is the head for life in the position of “Highest”. The head of the Supreme Council has the greatest powers within the DRF.
 Consists of:
 * Family Council
 * DRF Fundation
@@ -62,7 +62,7 @@ Consists of:
 (non-market debt-free liquidity)
 - The World Reserve
 
-**The Round Table** is a governing and executive council consisting of Blocs, which is elected and headed by an approved Supreme Council and an elected representative from all regulatory bodies of the Round Table. Each Bloc is independent and has its own monetary and salary options.
+**2.The Round Table** is a governing and executive council consisting of Blocs, which is elected and headed by an approved Supreme Council and an elected representative from all regulatory bodies of the Round Table. Each Bloc is independent and has its own monetary and salary options.
 Consists of:
 * Bank
 - World Reserve Currency WRC (non-market debt liquidity)

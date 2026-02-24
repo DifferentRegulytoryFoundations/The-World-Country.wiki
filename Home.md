@@ -26,9 +26,9 @@ Menshenin Vladimir Dmitrievich
 27.12.2021
 ОВМ: 77533
 
-[White paper of The World Country .docx](https://github.com/user-attachments/files/25470888/White.paper.of.the.country.DRF.docx)
+[White paper of the country DRF.docx](https://github.com/user-attachments/files/25506689/White.paper.of.the.country.DRF.docx)
 
-[Для РФ белая бумага страны DRF.docx](https://github.com/user-attachments/files/25470735/DRF.docx)
+[Для РФ белая бумага страны DRF.docx](https://github.com/user-attachments/files/25506694/DRF.docx)
 
 [Народное Вече России.docx](https://github.com/user-attachments/files/25449669/default.docx)
 

@@ -1,6 +1,4 @@
-
-<img width="2560" height="2560" alt="Сжатое с антарктидой" src="https://github.com/user-attachments/assets/c00e5ce0-352f-4aad-ba06-64cee9b590a8" />
-
+<img width="1024" height="1024" alt="Сжатое с антарктидой" src="https://github.com/user-attachments/assets/c00e5ce0-352f-4aad-ba06-64cee9b590a8" />
 
 Menshenin Vladimir Dmitrievich
 Российская Федерация

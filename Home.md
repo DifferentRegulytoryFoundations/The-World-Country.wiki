@@ -1,6 +1,6 @@
-Menshenin Vladimir Dmitrievich 
+Menshenin Vladimir Dmitrievich
 Российская Федерация
-Паспорт: 
+Паспорт:
 Меньшенин Владимир Дмитриевич
 Серия и номер - 4513 174409
 Выдан: Отделение УФМС России по ГОР. Москве по району Нагорный 19.07.2013 код подразделения: 770-038
@@ -12,12 +12,12 @@ Menshenin Vladimir Dmitrievich
 Р-н: Ш. Варшавское
 Дом 70 , корп. 2, кв. 83
 ОТДЕЛЕНИЕ УФМС РОССИИ по ГОР. МОСКВЕ ПО РАЙОНУ НАГОРНЫЙ
-770-038 
+770-038
 Сведения о ранее выданных паспортах
 Серия: 4508 Номер: 753531 Код: 772-034 Выдан: 19.10.2006
 Семйеное положение: Холост
 Был женат:
-Дворец Бракосочетания номер 3 Управления ЗАГС Москвы 
+Дворец Бракосочетания номер 3 Управления ЗАГС Москвы
 29.12.2019
 С гр. Кузьминой Е.А 03.10.1998г.
 Номер записи и акта: 120199770003503814003
@@ -26,193 +26,219 @@ Menshenin Vladimir Dmitrievich
 27.12.2021
 ОВМ: 77533
 
-DRF (Differents Regultory Foundations) — это совокупность регулирующих Оснований, образующих структуру управления, называемую «От центра масс к центру масс».
-Первая в мире виртуальная страна.
+[White paper of The World Country .docx](https://github.com/user-attachments/files/25470888/White.paper.of.the.country.DRF.docx)
 
-Структура управления: Децентрализованно-иерархическая с циклической обратной связью.
+[Для РФ белая бумага страны DRF.docx](https://github.com/user-attachments/files/25470735/DRF.docx)
 
-Экономическая система: экономика представляет собой распределенную экономическую систему.
-- Государство регулирует экономику посредством денежно-кредитной политики и не принимает непосредственного участия в регулировании всей экономической системы. Каждая единица общества изначально обладает отдельными правовыми, экономическими и денежными полномочиями.
+[Народное Вече России.docx](https://github.com/user-attachments/files/25449669/default.docx)
 
-Ландшафтный и инфраструктурный стиль страны: представляет собой инфраструктуру, высеченную из существующего ландшафта и виртуального пространства с параметрами, максимально приближенными к реальному миру, с интегрированным искусственным интеллектом.
+[differentregulytoryfoundations@gmail.com](mailto:differentregulytoryfoundations@gmail.com)
 
-Самодостаточная, развивающаяся система управления:
+White paper of The World Country
 
-1. Высший Совет - высший управляющий орган страны, возглавляемым выбранным Семейным Светом из состава семьи основателя главой пожизненно, основатель является главой пожизненно в должности "Высший". Глава Высшего Совета владеет наибольшими полномочиями внутри ДРФ. 
+The World Country - is a collection of Regulatory Foundations that form a control structure called “From Center of Mass to Center of Mass.”
 
-Состоит из:
-- Семейный совет
-- DRF Fundation
-DRF  Токен
-Пенсионный Фонд Мира
-DRF Fundation (RIC) - регулирующиеся инвестиционные товары
-Глобальный Фонд RIC (GDP tokens)
-- Мировая Резервная Валюта WRC
-(нерыночная не долговая ликвидность)
+Management structure: Decentralized-hierarchical with cyclic feedback.
 
-2.Круглый стол - управляюще исполнительный совет, состоящий из Блоков, который является избирательным и возглавляется утверждённым Высшим Советом и избранным представителем от всех регулирующих органов Круглого . Каждый Блок является независимым. 
+Economic system: the economy is a distributed economic system.
 
-Состоит из:
-- Мировая Резервная Валюта WRC
-(нерыночная долговая ликвидность)
-- Всемирная биржа
-- Глобальный банк
-- Дипломатический Блок
-- Экономический Блок
-- Научный Блок
-- Правовой Блок
-- Цифровой Блок
-- Предпринимательский Блок
-- Социальный Блок
-- Инфраструктурный Блок
-- Социальный Блок
-- Отраслевой Блок
-- Судебный Блок
-- Другие Блоки, которые могут быть добавлены Круглым Столом для обеспечения структуры управления DRF
+The state regulates the economy through monetary policy and does not directly participate in regulating the entire economic system. Each unit of society initially possesses distinct legal, economic, and monetary powers.
+The country's landscape and infrastructure style represents infrastructure carved from the existing landscape and virtual space with parameters as close as possible to the real world, with integrated artificial intelligence.
 
-3.Децентрализованное Сообщество Граждан - Совет Граждан который возглавляется избранным от децентрализованного сообщества граждан представителем на основе внутренних правил сообщества.
+Self-sufficient, developing management system:
 
-Состоит из:
-- Accounting capitalization of the world (ACW)
-- Глобальное Сообщество Децентрализованных Товаров
-- Глобальное Сообщество «Твоё право ограничивает Моё право»
+The Supreme Council is the highest governing body of the country, headed by the chosen Family Light from the founder’s family as the head for life, the founder is the head for life in the position of “Highest”. The head of the Supreme Council has the greatest powers within the DRF.
+Consists of:
 
-Мировая Резервна валюта (WRC):
-Валюта в равновесном значении - эмиссионно долговая валюта с ограниченным принципом эмиссии, поделённая на рыночную и нерыночную ликвидность где нерыночная ликвидность увеличивается согласно росту ВВП за вычетом инфляции.
+Family Council
+DRF Fundation
+DRF Token
+DRF Pension Fund
+DRF Fundation (RIC) - regulated investment goods
+The RIC Global Fund (GDP tokens)
+Bank
+World Reserve Currency WRC
+(non-market debt-free liquidity)
+The Round Table is a governing and executive council consisting of Blocs, which is elected and headed by an approved Supreme Council and an elected representative from all regulatory bodies of the Round Table. Each Bloc is independent and has its own monetary and salary options.
+Consists of:
 
-1. Валюта выдаётся в рынок согласно ВВП.
-2. Равное количество валюты остаётся у эмитента.
-3. Валюта делится на рыночную и нерыночную ликвидность.
-- «Нерыночная ликвидность» делится на «долговую» для круглого Совета и «не долговую» для Высшего Совета
-- «Рыночная ликвидность» используется в международных денежных отношениях внутри рынка.
-- Вводится понятие «всеобщий налог» на кошелек «рыночной ликвидности»
- 
-Не долговая нерыночная ликвидность: находится в распоряжении Высшего совета
-- может быть выдана в рыночную ликвидность
-- может быть изъята из рыночной ликвидности через всеобщий налог на кошелёк (корреляция цены и покупательской способности учтена)
-Долговая нерыночная ликвидность:
-- Находится в распоряжении Круглого Стола
-- Выдаётся в долг под процент определённый Круглым Советом (после того как вся рыночная ликвидность будет полностью введена в международные денежные отношения - «долговая нерыночная ликвидность» будет открыта для выдачи кредитов Центральным Банкам всех стран)
+Bank
+World Reserve Currency WRC (non-market debt liquidity)
+The World Reserve
+The Global Exchange
+Diplomatic Block
+Economic Block
+Science Block
+Legal Block
+Digital Block
+Entrepreneurial Block
+Social Block
+Infrastructure Block
+Social Block
+Industry Block
+Judicial Block
+Other Blocks that can be added by the Round Table to provide a DRF management structure
+3.Decentralized Community of Citizens - Council of Citizens, which is headed by a representative elected from the decentralized community of citizens based on the internal rules of the community.
 
-Работа валюты:
-- «Всеобщий налог - это налог на кошелёк. 
-- На кошелёк всех Центральных Банков мира выдаётся «рыночная ликвидность» в размере 1 годового ВВП. Ликвидность заблокирована, открывается часть «рыночной ликвидности» раз в год на процент определённый Высшим Советом.
-- При выдаче «долговой нерыночной ликвидности» в долг Круглым Советом и изъятии Высшим советом - тело долга пересчитывается согласно количеству изъятия из системы, проценты остаются неизменными (так как при изъятии Высшим Советом «рыночной ликвидности» из рынка - рыночная цена будет изменена в пользу уменьшения, должник взяв в долг «нерыночную долговую ликвидность» и вбросив её в экономику обязан вернуть больше чем может продать товаров с новыми ценами, чтобы не ухудшать положение должника, тело долга будет снижено на величину процентного изъятия денег из системы через всеобщий налог а проценты изменятся). 
-- Высший Совет обязан вернуть недостающее количество «нерыночной долговой ликвидности» которая была выдана в долг из нерыночной ликвидности от Круглого стола в пользу Круглого Стола , чтобы не снижать общую «нерыночную долговую ликвидность» Круглого стола.
-- Круглый стол после изъятия  «рыночной ликвидности»(возврата долга) в пользу «нерыночной долговой ликвидности» - обязан вернуть % свыше тела долга в пользу Высшего Совета, чтобы не уменьшать общую «нерыночную не долговую ликвидность» Высшего Совета, за вычетом зарплат установленных Круглым Столом.
+Consists of:
 
-Таким образом «рыночная ликвидность» и «нерыночные долговая и не долговая ликвидность абсолютно контролируемы и смогут находиться в равновесном значении друг к другу.
+Accounting capitalization of the world (ACW)
+Community of Decentralized Goods
+multicurrency system in equilibrium
+Community “Your right limits My right”
+The Bank is a global bank with deposit and lending rights and can issue its own token.
 
-Увеличение нерыночной ликвидности: 
-- «Нерыночная ликвидность» увеличится на % от роста ВВП всего мира в пересчёте на WRC. При общем падении «рыночной ликвидности» и падении ВВП - «нерыночная ликвидность» не увеличивается до момента пока не будет преодолён пик роста ВВП с учётом сложной инфляции. - При росте ВВП но снижении «рыночной ликвидности» - ВВП будет пересчитан (может сложиться ситуация где при росте ВВП снизится количество «рыночной ликвидности» в рынке из за изьятия через «всеобщий налог» а цены упадут и технически ВВП может показать рост а в цифрах упасть, тогда пересчёт будет производится без учёта снижения «рыночной ликвидности» так будто изъятия не было).
+It is now possible to create a card for every inhabitant of the planet Earth by providing an internal passport indicating the place of residence.
+It is also possible to create deposit strategies based on the bank's internal rules.
+It is the issuer of The World Reserve.
+Global Bank – a global bank with deposit and lending rights
+– can issue its own token.
 
-Всемирная биржа - всеобщая мировая биржа торгующая валютами, товаром, токенизированными активами, акциями, производными финансовыми инструментами и ресурсами всех возможных видов.
-- Каждый гражданин мира имеет право зарегистрироваться и торговать всеми инструментами входящими в состав биржи
-- Мульти IPO 
-Начните предпринимательскую деятельность
-Продайте выпущенный товар
-Отчитайтесь в честном отчёте о финансовой деятельности
-Создайте токен привязанный к предпринимательской деятельности
-Зарегистрируйте токен в системе учета биржи
-Торгуйте токеном
-Заплатите комиссию с продажи
+the ability to create a card for every inhabitant of the planet Earth is open, based on the individual's national passport.
+the ability to create deposit strategies based on the bank's internal rules.
+is the issuer of The World Reserve
+World Reserve Currency (WRC):
+Issued debt currency is a currency whose emission increases according to the emission rate on the total money supply per annum.
+The issuer is the Bank.
 
-Глобальный банк - общемировой банк имеющий право депозитной и кредитной деятельности, может выпустить собственный токен.
-- открыта возможность создания сета для каждого жителя планеты земля на основе предоставления внутреннего паспорта где проживает человек
-- возможность создавать депозитные стратегии на основе внутренних правил банка
+The initial issue is based on global GDP.
+The issue rate is the annual interest rate on the total money supply, in accordance with inflation targets.
+The policy of redistribution and substitution works as follows: you can give 20% of the total money supply to the system, of which 10% will be issued as debt and 10% will be issued as a cash injection. At the same time, you can use a universal tax on the wallet to withdraw 20% of all money from the system. To ensure that there are enough funds for debt repayment, you can gradually add 10% to the system. With proper redistribution of funds, inflation will be zero.
+The inflation target is 0.2% per annum.
+3.A general tax is a tax on the wallet for 'market liquidity.
+The currency is divided into "market liquidity" and "non-market liquidity."
+"Market liquidity" is issued to the wallets of all central banks worldwide, based on the GDP of each country, in a blocked form. "Market liquidity" is released once a year at a percentage determined by the Supreme Council.
+"Market liquidity" is used in international monetary relations and does not participate in the currency markets of countries around the world.
+"Non-market liquidity" - appears according to the issue rate.
+"Non-market liquidity" is divided equally between "debt non-market liquidity" for the Round Table and "non-debt non-market liquidity" for the Supreme Council.
+Non-debt non-market liquidity:
 
+At the disposal of the Supreme Council
+Can be issued into market liquidity at the discretion of the Supreme Council
+Can be withdrawn from "market liquidity" through a "general tax" on the wallet (changes in debt principals, interest recalculation, and liquidity balancing are taken into account and described below).
+Debt non-market liquidity:
+At the disposal of the Round Table.
+Lent at an interest rate determined by the Bank, called the "key rate."
+World Reserve (TWR):
+World Reserve (WRC) is a commodity backed by liquid instruments, designed to cover the inflation of global currencies and issued as a tokenized asset without the ability to directly earn money by the issuer, Global Bank.
 
+Initial supply: global GDP at the time of issue, valued in US dollars.
+Total supply is unlimited.
 
-DRF Fundation: 
-Это официальный инвестиционный фонд страны занимающийся созданием токенов и разработкой различных инвестиционных стратегий внутри Differents Regultory Foundations для мировой цивилизации.
+The TWR supply is increased by a percentage of global GDP growth net of inflation once a year following the receipt of a full economic report on the global economy.
+Market sale at the current exchange rate, based on the assumption that 1 dollar equals 1 TWR.
+The issuer's market price of TWR is adjusted for global inflation.
+Combined collateralization of debt and non-debt liquid instruments.
+The issuer actively participates in the market without the right to receive income.
+One-time fee of 4% of the initial token sale amount.
+Issuer commission of 0.05% annually at the end of the reporting period of the total market value of the asset.
+The issuer has the right to lend the proceeds from the sale of TWR assets.
+Global Bank does not have the right to block or impose sanctions on asset holders, except in cases where the funds invested in the asset were obtained through money laundering or theft.
 
-1.DRF Token - это официальный токен Differents Regultory Foundations, который привязан ко всей деятельности страны на основе стандартов отчётности без права на голосования но с правом на выплату дивидендов.
+The Global Exchange is a global exchange trading currencies, commodities, tokenized assets, stocks, derivatives, and all types of resources.
 
-- Предназначен для привлечения инвестиций в страну
+Every citizen of the world has the right to register and trade all instruments included in the exchange.
+Multi-IPO
+Start a business
+Sell the issued product
+Report an honest financial report
+Create a token tied to the business
+Register the token in the exchange's accounting system
+Trade the token
+Pay a commission on the sale
+DRF Fundation - official fund Differents Regulytory Foundations country.
 
+1.DRF Token - is a country token of Differents Regulatory Frameworks that is tied to all activities of the country and is linked to its own "profit per capita" reporting standards, without voting rights but with the right to pay dividends.
 
-2.Пенсионный Фонд Мира - это Токенизированный Фонд пенсионных накоплений граждан мира с полуавтоматической стратегией инвестирования и максимально возможной ликвидностью. Выпущенный токен является товаром и продаётся на открытом рынке, вырученные средства инвестируются в состав токена.
+2.DRF Pension Fund - is a Tokenized Pension Fund for citizens of the world with a semi-automatic investment strategy and the highest possible liquidity. The issued token is a commodity and is sold on the open market, the proceeds are invested in the token:
 
-Состав Токена:
-10 крупнейших индустрий мировой экономики
-100 крупнейших компаний в каждой отдельной индустрии
+Each issued token has two dividend payout options:
+DIV ON - dividends are received on projects included in the token
+DIV IN - all dividends are reinvested in the strategy based on the capitalization percentage of the projects included in the token
 
-- Привязка 1к1
-- Полное покрытие стратегии, включая сетевые сборы
-- Средства ребалансируются раз в 6 месяцев
-- Дивиденды инвестируются в состав токена и перераспределяются по формуле % капитализации компаний входящих в состав стратегии.
-- Фонд является открытым и не обязывает граждан принимать принудительное участие
-- Собственная комиссия Фонда 0,1%, комиссия берётся с первичной продажи токена и за каждый последующий год владения токеном (рассчитывается ежедневно на основе чистой стоимости активов стратегии
+10 to 10:
+Composition of the Token
+10 largest industries in the world economy
+100 largest companies in each industry
 
+Link 1k1
+Full strategy coverage, including network fees
+Funds are rebalanced every 6 months
+Dividends are invested into the token and redistributed according to the formula of % capitalization of the companies included in the strategy.
+The fund is open and does not oblige citizens to participate forcibly
+The Fund’s own commission is 0.1%, the commission is taken from the initial sale of the token and for each subsequent year of token ownership (calculated daily based on the net asset value of the strategy
+10 to 100:
+Composition of the Token
+10 largest industries in the world economy
+10 largest companies in each industry
 
-3.DRF Fundation (RIC) - это фонд выпускающий регулирующиеся инвестиционные товары и стратегии в виде токенов которые отражают динамику различных инвестиционных инструментов. Так как RIC является товаром, то даже в случае банкротства эмитента - отсутствует риск банкротства токена RIC:
+Link 1k1
+Full strategy coverage, including network fees
+Funds are rebalanced every 6 months
+Dividends are invested into the token and redistributed according to the formula of % capitalization of the companies included in the strategy.
+The fund is open and does not oblige citizens to participate forcibly
+The Fund’s own commission is 0.1%, the commission is taken from the initial sale of the token and for each subsequent year of token ownership (calculated daily based on the net asset value of the strategy
+3.DRF Fundation (RIC) is a fund that issues regulated investment products and strategies in the form of tokens that reflect the dynamics of various investment instruments. Since RIC is a commodity, even in the event of bankruptcy of the issuer, there is no risk of bankruptcy of the RIC token:
 
-TBP 10 DIV ON (Top 10 Blockchain) — это инвестиционная стратегия, которая инвестирует в 10 лучших блокчейн-проектов с возможностью выплаты дивидендов DIV ON. Дивиденды выплачиваются каждые 6 месяцев в токенах от проектов, включенных в стратегию, на кошельки держателей токенов.
-- привязка 1:1
-- Ребалансировка портфеля каждые 6 месяцев.
-- Полное покрытие через DRF Fundation, включая сетевые сборы
-- Собственная комиссия DRF Fundation 0,1%, комиссия берётся с первичной продажи токена и за каждый последующий год владения токеном (рассчитывается ежедневно на основе чистой стоимости активов стратегии
+TBP 10 DIV ON (Top 10 Blockchain) is an investment strategy that invests in the top 10 blockchain projects with the possibility of paying dividends DIV ON. Dividends are paid every 6 months in tokens from projects included in the strategy to the wallets of token holders.
 
-TBP 10 DIV IN (Top 10 Blockchain) — это инвестиционная стратегия, которая инвестирует в 10 лучших блокчейн-проектов с возможностью выплаты дивидендов DIV IN. Полученные дивиденды DIV IN полностью реинвестируются в TBP 10, исходя из капитализации проектов, включенных в стратегию.
-- привязка 1:1
-- Ребалансировка портфеля каждые 6 месяцев.
-- Полное покрытие через DRF Fundation, включая сетевые сборы.
-- Собственная комиссия DRF Fundation в размере 0,1%, комиссия берётся с первичной продажи токена и за каждый последующий год владения токеном (рассчитывается ежедневно на основе чистой стоимости активов стратегии
+1:1 binding
+Portfolio rebalancing every 6 months.
+Full coverage through DRF Fundation, including network fees
+DRF Fundation own commission 0.1%, the commission is taken from the initial sale of the token and for each subsequent year of token ownership (calculated daily based on the net asset value of the strategy
+TBP 10 DIV IN (Top 10 Blockchain) is an investment strategy that invests in the top 10 blockchain projects with the possibility of paying dividends DIV IN. Dividends received by DIV IN are fully reinvested in TBP 10, based on the capitalization of projects included in the strategy.
 
+1:1 binding
+Portfolio rebalancing every 6 months.
+Full coverage through DRF Fundation, including network fees.
+DRF Fundation’s own commission of 0.1%, the commission is taken from the initial sale of the token and for each subsequent year of token ownership (calculated daily based on the net asset value of the strategy
+4.The RIC Global Fund (GDP tokens) is a tokenized fund investing in the real sector of the economy:
 
+GDP token by country (Russia, USA, etc.) is an investment strategy that engages in direct investment in the country to which the token is linked with the possibility of paying dividends from investments in the real sector of the country linked to the token. The emission of the token will amount to the GDP of the country for which the token is issued.
 
+Emissions are limited by the country’s GDP growth minus inflation
+The issuer is obliged to invest funds from the sale of the token into the real sector of the country tied to the token
+The token is freely traded on the securities market
+The investor is guided by the GDP of the country tied to the token
+Limited emission and the obligation of the issuer to invest in the real sector of the country tied to the token increases the investment attractiveness of the token
+The issuer’s obligation to decide on the payment of dividends from profits from direct investments increases confidence in the token
+The ease of estimating GDP gives the investor a degree of understanding as to whether the token is worth investing in
+The decentralized commodity of the citizens of the world civilization:
 
-RIC S&P 500 profit per capita - это токен отражающий динамику прибыли на человека среди 500 крупнейших мировых компаний входящих в состав индекса S&P 500.
-- Необходим сбор больших данных в полуавтоматическом режиме для успешной работы токена.
+Accounting capitalization of the world (ACW):
+Сalculate the accounting capitalization of planet earth and link any capitalization that will be at the full and rapid disposal of the citizens of the earth.If a full-fledged colony of people appears on Mars, then all the resources of Mars will be linked to the accounting capitalization of the product.
+determine the cost and introduce an unconditional basic income through universal unblocking to the account of every citizen of the earth
+decentralized storage in each country according to its accounting capitalization
+The control of the interest rate of the issue to the commodity wallet is carried out by a decentralized community of citizens of the DRF and by President of DRF decentralization community of citizens
+A global reserve can be issued for a contribution to global public activity by a decentralized community of citizens according to the rules of operation of the accounting system described separately.
+every citizen of human civilization can receive an asset according to an official document approved by the countries where the citizen received the document officially at birth, if the citizen does not have a birth certificate, he will be able to obtain a certificate in the DRF according to another official document. In order to avoid double expenses, the document must be confirmed by the official party.
+If a citizen of the world has not received the world reserve as an unconditional basic income since the foundation of the DRF, then the citizen has the right to receive an asset for the entire period of the payments' existence.
+The Supreme Council can buy goods from the market for a percentage determined by all DRF structures.
 
-4.Глобальный Фонд RIC (GDP tokens) - это токенизированный фонд занимающийся инвестициями в реальный сектор экономики:
+Digital Block - While everyone has a precise definition of how to work and interact with the other blocks, the digital block requires a special explanation, specifically what it's for and why it was created.
+The digital system is designed in such a way that it converts mere particles of electricity into full-fledged video, images, and transmitted information via various signals.
+Particle transformation can get out of control, even for those performing the transformation.
 
-GDP токен по странам (Russia, USA и т.д) - это инвестиционная стратегия которая занимается прямыми инвестициями в страну к которой привязан токен с возможностью выплаты дивидендов от инвестиций в реальный сектор привязанной к токену страны. Эмиссия токена составит ВВП страны для которой выпускается токен.
-- Эмиссия ограничена ростом ВВП страны за вычетом инфляции
-- Эмитент обязан инвестировать средства с продажи токена в реальный сектор привязанной к токену страны
-- Токен свободно торгуется на рынке ценных бумаг
-- Инвестор ориентируется по ВВП страны привязанной к токену
-- Ограниченность эмиссии и обязанность эмитента инвестировать в реальный сектор привязанной к токену страны увеличивает инвестиционную привлекательность токена
-- Обязанность эмитента принимать решение о выплате дивидендов с прибыли от прямых инвестиций повышает доверие к токену
-- Простота оценки ВВП даёт степень понимания инвестору, стоит ли инвестировать в токен
+Why are particle transformation rules necessary?
+- The modern scientific community can figure out how to transform particles into almost anything.
+- When this happens, unforeseen circumstances may arise:
+- crustal shift
+- conversion of any resource into a weapon
+- creation of viruses
 
-Децентрализованный товар граждан мировой цивилизации:
+If you don't understand the rules:
+ People who control the digital space will do stupid things and destroy everything around them.
 
-Accounting capitalization of the world (ACW): 
-Рассчитать учётную капитализацию планеты Земля и связать любую капитализацию, которая будет в полном и быстром распоряжении граждан Земли. Если на Марсе появится полноценная колония людей, то все ресурсы Марса будут связаны с учётной капитализацией мира.
-
-- Определить стоимость учётной капитализации мира и ввести безусловный базовый доход посредством всеобщей разблокировки на счёт каждого гражданина Земли.
-- Децентрализованное хранение в каждой стране в соответствии с её учётной капитализацией
-- Контроль процентной ставки по общему выпуску ACW осуществляется «Децентрализованным сообществом граждан» ДРФ и президентом «Децентрализованного сообщества граждан» ДРФ.
-- Средства ACW могут выплачиваться гражданам дополнительно за внесённый вклад в глобальную общественную деятельность «Децентрализованным Сообществом Граждан» в соответствии с правилами функционирования системы учёта, описанными отдельно «Децентрализованным Сообществом Граждан» самостоятельно.
-
-Цифровой Блок - если с остальными блоками у каждого есть точное определение как работать и выстраивать взаимодействия, то по поводу цифрового блока необходимо специально пояснение а именно для чего он нужен и зачем появился.
-- Цифровая система устроена таким образом, что преобразует всего лишь частицы электричества в полноценное видео, картинку и передаваемую информацию посредством разных сигналов
-- Трансформация частиц может выйти из под контроля даже тех кто производит данную трансформацию.
-
-Зачем нужны правила трансформации частиц:
- - Современное научное сообщество может придумать как трансформировать частицы практически во что угодно 
-- Когда это произойдет могут наступить непредвиденные обстоятельства 
-- сдвиг земной коры 
-- преобразование любого ресурса в оружие 
-- создание вирусов 
-
-Не поймете правил:
-- Люди, контролирующие цифровое пространство, наделают глупостей и уничтожат все вокруг. 
-Они делают картинку и видео из частиц электричества!!! - правила трансформации частиц крайне важны крайне.
-- Последствия могут быть кране катастрофичными.
-- Необходимо срочное вмешательство государства с целью описания правил взаимодействия и трансформации частиц.
+They make images and videos from electrical particles!!! - Particle transformation rules are extremely important.
+The consequences could be catastrophic.
+Urgent government intervention is needed to define the rules for particle interaction and transformation.
 
 Официальные контактные данные
 Different Regulytory Foundations:
 +79919336422
 +79960476422
-MercuryFromSun@yandex.ru 
-DifferentRegulytoryFoundation@gmai.com
-vovanishe19921@gmail.com
+[MercuryFromSun@yandex.ru](mailto:MercuryFromSun@yandex.ru)
+[DifferentRegulytoryFoundation@gmai.com](mailto:DifferentRegulytoryFoundation@gmai.com)
+[vovanishe19921@gmail.com](mailto:vovanishe19921@gmail.com)
 [Differentrealityfund@gmail.com](mailto:Differentrealityfund@gmail.com)
 https://t.me/DifferentRegulytoryFoundations
-[White paper of the country DRF.docx](https://github.com/user-attachments/files/25397819/White.paper.of.the.country.DRF.docx)
-[Для РФ белая бумага страны DRF.docx](https://github.com/user-attachments/files/25397824/DRF.docx)
-[Народное Вече России.xlsx](https://github.com/user-attachments/files/25397826/default.xlsx)
-
